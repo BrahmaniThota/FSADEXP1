@@ -1,1 +1,4 @@
-Feature update 
+Feature update
+Bug fixed
+Bug fixed 
+>>>>>>> bug-fix
